@@ -6,6 +6,10 @@ updates:
       interval: "daily"
       time: "17:00"
       timezone: "Asia/Tokyo"
+    groups:
+      kotlin:
+        patterns:
+          - "org.jetbrains.kotlin.*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
